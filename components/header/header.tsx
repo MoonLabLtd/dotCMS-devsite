@@ -154,7 +154,7 @@ export default function Header({
   }, [isMobileMenuOpen]);
 
   return (
-    <header className="sticky top-0 z-50 w-full overflow-x-clip">
+    <header className="sticky top-0 z-50 w-full">
       <div
         ref={headerBarRef}
         className="relative z-[60] w-full border-b bg-background"
@@ -180,7 +180,7 @@ export default function Header({
                 primaryNavItems={primaryNavItems}
               />
             ) : (
-              <div className="ml-3 flex min-w-0 flex-1 justify-start overflow-hidden sm:ml-5 lg:ml-8">
+              <div className="ml-3 flex min-w-0 flex-1 justify-start sm:ml-5 lg:ml-8">
                 <HeaderSiteDesktopNav
                   currentOpenMenu={currentOpenMenu}
                   setCurrentOpenMenu={setCurrentOpenMenu}
