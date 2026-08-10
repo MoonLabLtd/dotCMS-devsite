@@ -2,7 +2,7 @@
 
 /*
  * This is a temporary version of this function to generate the YAML file for the Docker Compose file.
- * A real version would need to fetch the baseYaml value from https://dotcms.com/run/clean.
+ * A real version would need to fetch the baseYaml value from https://dev.dotcms.com/run/clean.
  * This is not possible in a dev environment due to CORS, and will need a bit of testing once deployed.
  * However, we still need SOMETHING to get us started, so this is a stopgap measure.
  */
