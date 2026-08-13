@@ -8,6 +8,7 @@ import { GoogleAnalytics } from '@next/third-parties/google';
 import { AlertBanner } from '@/components/AlertBanner';
 import MicrosoftClarity from '@/components/metrics/MicrosoftClarity';
 import { InitialScroll } from '@/components/InitialScroll';
+import { WelcomeModal } from '@/components/WelcomeModal';
 import { SpeedInsights } from "@vercel/speed-insights/next"
 import { WarmlyScript } from '@/components/metrics/Warmly';
 import { MeiroScript } from '@/components/metrics/Meiro';
@@ -87,6 +88,7 @@ export default function RootLayout({
                 } 
               />
               <InitialScroll />
+              <WelcomeModal />
               <DotContentAnalytics config={AnalyticsConfig} />
               {children}
               <Toaster />
