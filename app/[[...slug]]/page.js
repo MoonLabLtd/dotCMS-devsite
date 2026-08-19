@@ -14,6 +14,7 @@ import {
 } from "@/services/docs/getDocsSlugIndex";
 import { redirect } from "next/navigation";
 import { isDocsExperiencePath } from "@/config/docs-path-roots";
+import GettingStartedModalMount from "@/components/GettingStartedModalMount";
 
 /**
  * Generate metadata
@@ -138,20 +139,26 @@ export default async function Page({ params, searchParams }) {
         const navItems = matchingSection?.items || [];
 
         return (
-            <BlockPageAsset
-                pageContent={pageContent}
-                nav={navItems}
-                searchItems={searchData[0]?.dotcmsdocumentationchildren || []}
-                navSections={navSections}
-                buildNavigation={buildNavigation}
-            />
+            <>
+                <BlockPageAsset
+                    pageContent={pageContent}
+                    nav={navItems}
+                    searchItems={searchData[0]?.dotcmsdocumentationchildren || []}
+                    navSections={navSections}
+                    buildNavigation={buildNavigation}
+                />
+                {path === "/" && <GettingStartedModalMount />}
+            </>
         );
     }
 
     return (
-        <PageAsset
-            pageContent={pageContent}
-            buildNavigation={buildNavigation}
-        />
+        <>
+            <PageAsset
+                pageContent={pageContent}
+                buildNavigation={buildNavigation}
+            />
+            {path === "/" && <GettingStartedModalMount />}
+        </>
     );
 }
