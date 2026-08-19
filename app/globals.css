@@ -219,3 +219,14 @@ main {
   padding-left: 2rem;
 }
 
+/* Honor OS "reduce motion": collapse entrance/exit animations for the
+   Getting Started modal (and any Radix-animated surface) to near-instant. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
