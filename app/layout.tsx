@@ -14,6 +14,7 @@ import { MeiroScript } from '@/components/metrics/Meiro';
 import { DotContentAnalytics } from "@dotcms/analytics/react";
 import { AnalyticsConfig } from '@/util/config';
 import { AssistantProvider } from '@/components/chat/AssistantProvider';
+import { BackToTop } from '@/components/navigation/BackToTop';
 
 const inter = Inter({ 
   subsets: ['latin'],
@@ -87,6 +88,7 @@ export default function RootLayout({
                 } 
               />
               <InitialScroll />
+              <BackToTop />
               <DotContentAnalytics config={AnalyticsConfig} />
               {children}
               <Toaster />
