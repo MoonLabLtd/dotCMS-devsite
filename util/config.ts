@@ -55,6 +55,15 @@ export const Config = {
   BunnyApiKey: cleanEnv(process.env.BUNNY_STREAM_API_KEY),
   /** Bunny pull zone host for public thumbnails/HLS (e.g. vz-xxxx.b-cdn.net). */
   BunnyPullZone: cleanEnv(process.env.NEXT_PUBLIC_BUNNY_PULL_ZONE),
+  /**
+   * Feature flag for the homepage "Back to top" button. Disable instantly in
+   * production for rollback by setting NEXT_PUBLIC_ENABLE_BACK_TO_TOP=false.
+   * Enabled by default.
+   */
+  BackToTopEnabled: envBool(
+    process.env.NEXT_PUBLIC_ENABLE_BACK_TO_TOP,
+    true
+  ),
 } as const
 
 export const AnalyticsConfig = {
